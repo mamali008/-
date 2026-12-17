@@ -1,0 +1,6 @@
+{
+  "name": "آوا پرتال",
+  "description": "صفحه ورود امن کاربران و مدیریت پروفایل شخصی با احراز هویت گوگل و همگام‌سازی ابری.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
